@@ -1,0 +1,24 @@
+/* Estilos gerais do template estrutural */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+header {
+    background-color: #1e293b;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+nav a {
+    color: #cbd5e1;
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: 500;
+}
+nav a:hover {
+    color: #f43f5e;
+}
